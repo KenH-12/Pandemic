@@ -1,7 +1,7 @@
 {
     "require": {
         "mailgun/mailgun-php": "^4.3",
-        "symfony/http-client": "^7.4",
+        "symfony/http-client": "^8.2",
         "nyholm/psr7": "^1.8"
     },
     "config": {
